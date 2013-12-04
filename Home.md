@@ -1,5 +1,5 @@
 ## Running restcountries
-You will need Maven (and JDK obviously).
+You will need JDK, obviously, and Maven: https://maven.apache.org/
 
 1. Clone the project:
 ``
@@ -10,3 +10,5 @@ git clone git@github.com:fayder/restcountries.git
 mvn jetty:run
 ``
 3. The service must be available now at http://localhost:8081
+
+[Maven]: https://maven.apache.org/
