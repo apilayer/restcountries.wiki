@@ -1,5 +1,5 @@
 ## Running restcountries
-You will need JDK, obviously, and Maven: https://maven.apache.org/
+You will need JDK6+ and Maven: https://maven.apache.org/
 
 1. Clone the project:
 ``
