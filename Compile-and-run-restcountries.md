@@ -1,4 +1,3 @@
-## Running restcountries
 You will need JDK7 and Maven: https://maven.apache.org/
 NOTE: The branch "servlet2" works with JDK6
 
