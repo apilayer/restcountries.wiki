@@ -1,7 +1,7 @@
 ### Differences from previous version
 * "altSpellings" is now array of strings
 * "callingcode" is now "callingCodes" and is array of string
-* "currencies" is now array of strings
+* "currency" is now "currencies" and is array of strings
 * "nationality" is now "demonym"
 
 ### Available Data
