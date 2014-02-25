@@ -1,6 +1,6 @@
 ### Compile and run restcountries
 You will need JDK7 and Maven: https://maven.apache.org/
-NOTE: The branch "servlet2" works with JDK6 and servlet-api 2
+NOTE: The branch "servlet2" works with JDK6 and javax servlet-api 2
 
 1. Clone the project:
 ``
