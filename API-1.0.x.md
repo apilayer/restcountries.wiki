@@ -3,6 +3,7 @@
 * "callingcode" is now "callingCodes" and is array of string
 * "currency" is now "currencies" and is array of strings
 * "nationality" is now "demonym"
+* "borders" contains data about a country's land borders
 
 ### Available Data
 * code ISO 3166-1 alpha-2 ``"alpha2Code": "EE"``
@@ -24,6 +25,7 @@
 * timezones ``"timezones": ["UTC+02:00"]``
 * top-level domain ``"topLevelDomain": ".ee"``
 * translations ``"translations": { "de": "Estland", "en": "Estonia", "es": "Estonia", "fr": "Estonie"}``
+* borders ``"borders": [ "LVA", "RUS"]``
 
 ### REST Services
 - By code ISO 3166-1 alpha-2 http://restcountries.eu/rest/v1/alpha/NO
