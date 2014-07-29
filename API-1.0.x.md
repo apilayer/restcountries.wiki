@@ -4,6 +4,7 @@
 * "currency" is now "currencies" and is array of strings
 * "nationality" is now "demonym"
 * "borders" contains data about a country's land borders
+* "nativeName" contains the name of country in its native language
 
 ### Available Data
 * code ISO 3166-1 alpha-2 ``"alpha2Code": "EE"``
@@ -26,6 +27,7 @@
 * top-level domain ``"topLevelDomain": ".ee"``
 * translations ``"translations": { "de": "Estland", "en": "Estonia", "es": "Estonia", "fr": "Estonie"}``
 * borders ``"borders": [ "LVA", "RUS"]``
+* nativeName ``"nativeName": "العربية السعودية"``
 
 ### REST Services
 - By code ISO 3166-1 alpha-2 http://restcountries.eu/rest/v1/alpha/NO
