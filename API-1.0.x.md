@@ -27,7 +27,7 @@
 * top-level domain ``"topLevelDomain": ".ee"``
 * translations ``"translations": { "de": "Estland", "en": "Estonia", "es": "Estonia", "fr": "Estonie"}``
 * borders ``"borders": [ "LVA", "RUS"]``
-* nativeName ``"nativeName": "العربية السعودية"``
+* native name ``"nativeName": "العربية السعودية"``
 
 ### REST Services
 - By code ISO 3166-1 alpha-2 http://restcountries.eu/rest/v1/alpha/NO
