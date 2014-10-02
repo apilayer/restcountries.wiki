@@ -1,11 +1,3 @@
-### Differences from previous version
-* "altSpellings" is now array of strings
-* "callingcode" is now "callingCodes" and is array of string
-* "currency" is now "currencies" and is array of strings
-* "nationality" is now "demonym"
-* "borders" contains data about a country's land borders
-* "nativeName" contains the name of country in its native language
-
 ### Available Data
 * code ISO 3166-1 alpha-2 ``"alpha2Code": "EE"``
 * code ISO 3166-1 alpha-3 ``"alpha3Code": "EST"``
@@ -40,3 +32,11 @@
 - By region http://restcountries.eu/rest/v1/region/americas
 - By subregion http://restcountries.eu/rest/v1/subregion/southern%20asia
 - By language http://restcountries.eu/rest/v1/lang/et
+
+### Differences from previous version
+* "altSpellings" is now array of strings
+* "callingcode" is now "callingCodes" and is array of string
+* "currency" is now "currencies" and is array of strings
+* "nationality" is now "demonym"
+* "borders" contains data about a country's land borders
+* "nativeName" contains the name of country in its native language
