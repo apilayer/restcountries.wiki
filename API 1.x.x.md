@@ -32,6 +32,7 @@
 - By region http://restcountries.eu/rest/v1/region/americas
 - By subregion http://restcountries.eu/rest/v1/subregion/southern%20asia
 - By language http://restcountries.eu/rest/v1/lang/et
+- By name full-text http://restcountries.eu/rest/v1/name/aruba?fullText=true
 
 ### Differences from previous version
 * "altSpellings" is now array of strings
@@ -40,3 +41,4 @@
 * "nationality" is now "demonym"
 * "borders" contains data about a country's land borders
 * "nativeName" contains the name of country in its native language
+* option of full-text search by name
