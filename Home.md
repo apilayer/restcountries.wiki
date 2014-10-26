@@ -10,7 +10,7 @@ git clone git@github.com:fayder/restcountries.git
 ``
 mvn jetty:run
 ``
-3. The service must be available now at http://localhost:8081
+3. The service must be available now at http://localhost:8080
 
 ### REST API 1.x
 https://github.com/fayder/restcountries/wiki/API-1.x.x
