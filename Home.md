@@ -1,6 +1,5 @@
 ### Compile and run restcountries
-You will need JDK7 and Maven: https://maven.apache.org/
-NOTE: The branch "servlet2" works with JDK6 and javax servlet-api 2
+You will need JDK6 and Maven: https://maven.apache.org/
 
 1. Clone the project:
 ``
@@ -14,8 +13,5 @@ mvn jetty:run
 
 ### REST API 1.x
 https://github.com/fayder/restcountries/wiki/API-1.x.x
-
-### REST API 0.10.x
-https://github.com/fayder/restcountries/wiki/API-0.10
 
 [Maven]: https://maven.apache.org/
